@@ -1,0 +1,7 @@
+[workspace]
+members = [
+    "app",
+    "mock-psp"
+]
+
+resolver = "2"

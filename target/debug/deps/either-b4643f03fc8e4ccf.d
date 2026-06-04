@@ -1,0 +1,9 @@
+C:\Users\gvlkm\OneDrive - K L University\Desktop\koushik\resume\dodo-invoice-service\target\debug\deps\either-b4643f03fc8e4ccf.d: C:\Users\gvlkm\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\either-1.16.0\src\lib.rs C:\Users\gvlkm\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\either-1.16.0\src\serde_untagged.rs C:\Users\gvlkm\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\either-1.16.0\src\serde_untagged_optional.rs C:\Users\gvlkm\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\either-1.16.0\src\iterator.rs C:\Users\gvlkm\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\either-1.16.0\src\into_either.rs
+
+C:\Users\gvlkm\OneDrive - K L University\Desktop\koushik\resume\dodo-invoice-service\target\debug\deps\libeither-b4643f03fc8e4ccf.rmeta: C:\Users\gvlkm\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\either-1.16.0\src\lib.rs C:\Users\gvlkm\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\either-1.16.0\src\serde_untagged.rs C:\Users\gvlkm\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\either-1.16.0\src\serde_untagged_optional.rs C:\Users\gvlkm\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\either-1.16.0\src\iterator.rs C:\Users\gvlkm\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\either-1.16.0\src\into_either.rs
+
+C:\Users\gvlkm\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\either-1.16.0\src\lib.rs:
+C:\Users\gvlkm\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\either-1.16.0\src\serde_untagged.rs:
+C:\Users\gvlkm\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\either-1.16.0\src\serde_untagged_optional.rs:
+C:\Users\gvlkm\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\either-1.16.0\src\iterator.rs:
+C:\Users\gvlkm\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\either-1.16.0\src\into_either.rs:
