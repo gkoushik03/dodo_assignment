@@ -1,3 +1,9 @@
+## Demo Video
+
+Video Link: 
+https://www.loom.com/share/be347ab2c389402aacf7be15dcf3882a
+---
+
 # Dodo Invoice Service
 
 ## Overview
@@ -181,15 +187,7 @@ Included:
 * Concurrent payment test
 * Idempotency test
 * PSP timeout test
-
 ---
-
-## Demo Video
-
-Video Link: 
-https://www.loom.com/share/be347ab2c389402aacf7be15dcf3882a
----
-
 ## Project Structure
 
 ```text
